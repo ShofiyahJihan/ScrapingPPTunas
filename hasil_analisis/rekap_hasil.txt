@@ -1,0 +1,152 @@
+
+======================================================================
+TABEL 1 - Ringkasan data (X)
+======================================================================
+q1_medsos_anak.csv        24
+q2_batas_usia.csv          2
+q3_pembatasan.csv         33
+q4_larangan.csv           28
+q5_youtube_tiktok.csv     15
+q6_roblox_blokir.csv       1
+q7_pptunas.csv           625
+q8_meutya.csv              4
+Total tweet mentah     732 (artikel: 732)
+
+======================================================================
+PENINJAUAN JENIS TWEET + MATRIKS KONFUSI + METRIK (terapkan_peninjauan.py)
+======================================================================
+Keterangan: 'Tabel 3/4/5' pada keluaran ini = Tabel 4/5/6 pada artikel.
+Opini berbahasa asing yang dikeluarkan: 6
+                 tanggal                                                     teks_asli
+16   2026-03-28 04:31:04  People like this are honestly why PP TUNAS seems good in som
+195  2026-04-05 04:21:03  They realy just dump talking big about the law they want to 
+461  2026-06-25 07:44:43    Where's Indonesia? There's something called PP Tunas here.
+473  2026-07-01 11:35:10  that's too expensive but the privacy is more expensive than 
+485  2026-07-15 09:51:47  Please all indonesia people, don't use this to justify PP Tu
+507  2026-08-23 21:56:10  Fu*k, This is the reason behind safe search is to comply wit
+
+TABEL 3 (jumlah)
+ sentimen       negatif  netral  positif  All
+jenis_final                                 
+berita_humas        17     467       28  512
+opini               29       7        4   40
+tidak_relevan        6       2        4   12
+All                 52     476       36  564
+
+TABEL 3 (% per baris)
+ sentimen       negatif  netral  positif
+jenis_final                            
+berita_humas       3.3    91.2      5.5
+opini             72.5    17.5     10.0
+tidak_relevan     50.0    16.7     33.3
+
+TABEL 4 (n = 60)
+          positif  netral  negatif
+positif        4       5        8
+netral         1      19        6
+negatif        0       2       15
+Kesesuaian: 38/60 = 63.3%
+
+TABEL 5
+positif  presisi 0.80  recall 0.24  F1 0.36
+netral   presisi 0.73  recall 0.73  F1 0.73
+negatif  presisi 0.52  recall 0.88  F1 0.65
+Makro    presisi 0.68  recall 0.62  F1 0.58
+
+
+======================================================================
+DATA BERSIH: jumlah, rentang tanggal, per bulan (Tabel 1)
+======================================================================
+Total tweet bersih: 564 (artikel: 564)
+Rentang: 2026-03-28 00:00:00 s.d. 2026-10-12 09:26:43
+tanggal
+2026-03    148
+2026-04    260
+2026-05     45
+2026-06     20
+2026-07     28
+2026-08      8
+2026-09     22
+2026-10     33
+Freq: M
+
+======================================================================
+TABEL 4 - Sentimen menurut jenis tweet (artikel)
+======================================================================
+sentimen       negatif  netral  positif  All
+jenis_final                                 
+berita_humas        17     467       28  512
+opini               29       7        4   40
+tidak_relevan        6       2        4   12
+All                 52     476       36  564
+
+Persen per baris:
+sentimen       negatif  netral  positif
+jenis_final                            
+berita_humas       3.3    91.2      5.5
+opini             72.5    17.5     10.0
+tidak_relevan     50.0    16.7     33.3
+
+Semua tweet (artikel: netral 476 = 84,4%; negatif 52 = 9,2%; positif 36 = 6,4%):
+sentimen
+netral     476
+negatif     52
+positif     36
+sentimen
+netral     84.4
+negatif     9.2
+positif     6.4
+
+Rata-rata skor keyakinan model: 0.948 (artikel: 0,948)
+Rata-rata suka per sentimen (artikel: positif 18,0; negatif 13,1; netral 8,4):
+sentimen
+negatif    13.1
+netral      8.4
+positif    18.0
+April 2026: 260 tweet; 27 negatif (10.4%) (artikel: 260 dan 27 = 10,4%)
+
+======================================================================
+KELUARAN bandingkan_kata_kunci.py (Tabel 3 kata kunci pada artikel)
+======================================================================
+Jumlah dokumen per kelompok:
+  Berita (artikel)     17
+  Tweet berita/humas   511
+  Tweet opini          53
+
+     kata_kunci  Berita (artikel) (%)  Tweet berita/humas (%)  Tweet opini (%)  selisih berita - opini (poin)
+     pemerintah                  94.1                    31.1             17.0                           77.1
+    umur / usia                  94.1                    16.0             17.0                           77.1
+         medsos                  94.1                    17.8             22.6                           71.5
+        komdigi                  76.5                    37.6             13.2                           63.3
+           anak                 100.0                    58.1             41.5                           58.5
+       platform                  88.2                    25.6             32.1                           56.1
+      instagram                  52.9                     6.3              0.0                           52.9
+         tiktok                  52.9                    15.3              1.9                           51.0
+        youtube                  52.9                    13.1              3.8                           49.1
+      orang tua                  47.1                     4.7              3.8                           43.3
+           akun                  47.1                    14.5              7.5                           39.6
+         roblox                  35.3                    12.9              3.8                           31.5
+ privasi / data                  23.5                     1.2              1.9                           21.6
+         sanksi                  17.6                     5.7              0.0                           17.6
+           game                  11.8                     2.7              9.4                            2.4
+        korupsi                   0.0                     0.0              0.0                            0.0
+  hoax / bohong                   0.0                     0.2              0.0                            0.0
+blokir / banned                   5.9                     1.8              7.5                           -1.6
+   tidak setuju                   0.0                     0.0              1.9                           -1.9
+   judol / judi                   0.0                     0.6              3.8                           -3.8
+
+Tersimpan: hasil_analisis\perbandingan_tiga_kelompok.csv
+Catatan: tweet opini hanya sedikit; persentase pada kelompok kecil mudah berubah (1 tweet = beberapa poin).
+
+
+======================================================================
+GAMBAR 2 dan 3 - word cloud (buat_wordcloud.py)
+======================================================================
+15 kata terbanyak (seluruh tweet): [('platform', 170), ('pemerintah', 156), ('komdigi', 138), ('tidak', 104), ('ruang', 104), ('meta', 104), ('akun', 98), ('bawah', 96), ('indonesia', 95), ('komunikasi', 94), ('google', 92), ('tiktok', 91), ('usia', 88), ('roblox', 84), ('aturan', 78)]
+positif [('ruang', 13), ('bukan', 11), ('aman', 9), ('masa', 9), ('depan', 9), ('pemerintah', 8), ('generasi', 8), ('langkah', 7), ('indonesia', 7), ('lebih', 7)]
+netral [('platform', 146), ('pemerintah', 142), ('komdigi', 120), ('meta', 100), ('akun', 94), ('komunikasi', 91), ('bawah', 89), ('tiktok', 88), ('ruang', 88), ('indonesia', 83)]
+negatif [('tidak', 34), ('platform', 17), ('medsos', 13), ('komdigi', 13), ('kalau', 10), ('buat', 10), ('google', 10), ('jadi', 10), ('cuma', 9), ('main', 9)]
+Tersimpan: wordcloud_semua.png dan wordcloud_sentimen.png di hasil_analisis/
+
+
+Selesai. Salinan keluaran: hasil_analisis/rekap_hasil.txt
