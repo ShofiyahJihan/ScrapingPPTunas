@@ -1,0 +1,22 @@
+tingkat;tanggal;awal_teks;sentimen_model;label_usul;alasan
+A;2026-03-28 04:31:04;People like this are honestly why PP TUNAS seems good in some peoples eyes...;positif;netral;Opini warga berbahasa Inggris, nadanya sarkas/ambigu
+A;2026-03-28 12:08:59;Tadi di perjalanan ke Bandung, sempat ngobrol di WWCR Radio RRI soal PP Tunas...;netral;netral;Suara orang pertama, usul 'perlu substitusi'
+A;2026-03-28 12:11:34;PP Tunas menonaktifkan akun 70 juta anak... Lalu mereka mau ke mana?;negatif;negatif;Pertanyaan kritis, bukan siaran berita
+A;2026-03-30 04:57:38;TOK!! PP Tunas resmi berlaku. DKI top, uda langsung follow up, mari kita kawal...;netral;positif;Dukungan pribadi, bahasa santai
+A;2026-03-30 08:32:25;Namun, aturan tetaplah aturan di atas kertas jika tidak dibarengi peran kita...;positif;netral;Lanjutan utas yang sama dengan opini 'Akhirnya resmi!'
+A;2026-04-05 04:21:03;They realy just dump talking big about the law they want to make...;negatif;negatif;Keluhan pribadi, bahasa Inggris informal
+A;2026-04-07 14:06:05;Si hafidz masih bisa kerja dikit pembatasan anak untuk akses medsos usia 16 tahun...;positif;positif;Penilaian pribadi terhadap menteri dan kebijakan
+A;2026-04-09 15:30:46;Google & YouTube kok masih bandel ya? Sudah ada PP Tunas...;negatif;positif;Mendukung penegakan, mengkritik Google (arah sentimen terhadap PP Tunas: positif)
+A;2026-04-22 14:15:41;Jika tidak patuh PP Tunas, BLOKIR. WAJIB!;netral;positif;Seruan pribadi, mendukung penegakan
+A;2026-07-01 11:35:10;that's too expensive but the privacy is more expensive than that...;positif;negatif;"Menuduh PP Tunas dalih pengumpulan data; model salah baca"
+A;2026-07-15 09:51:47;Please all indonesia people, don't use this to justify PP Tunas...;negatif;negatif;Seruan menolak verifikasi usia
+A;2026-08-23 21:56:10;Fu*k, This is the reason behind safe search is to comply with indonesia age verification law...;netral;negatif;Umpatan, kesal pada verifikasi usia (sama dengan baris 34 sampel validasi)
+A;2026-10-07 14:43:22;Langkah tepat Komdigi, dorongan kepatuhan ke PP TUNAS ini penting...;netral;positif;Penilaian pribadi singkat
+B;2026-03-30 04:03:22;Keren nih langkah X yang gercep patuhi PP Tunas...;positif;positif;Nada pribadi tetapi berpola hashtag promosi
+B;2026-04-15 06:42:40;Kerja yang luar biasa ditunjukkan oleh Kementerian Komunikasi dan Digital...;positif;positif;Pujian, bisa akun pendukung
+B;2026-04-25 13:57:37;Dengar-dengar, Indonesia mulai menunjukkan taringnya di ruang digital...;positif;positif;Templat sama dengan opini 'Dengar-dengar, Delapan platform...'
+B;2026-07-02 02:03:48;Akun di Instagram yang spill harga outfit pejabat sudah diblokir oleh Komdigi...;netral;negatif;Komentar kritis, tidak menyebut PP Tunas
+B;2026-07-18 04:24:49;Interesting. I wonder if this is how they complied with PP Tunas here as well;negatif;netral;Sangat pendek dan ambigu
+B;2026-03-31 11:48:20;Ekosistem digital tak selalu ramah... #KritisTanpaMembenci;positif;positif;Hashtag kampanye bersama
+B;2026-05-04 12:02:21;Teroris mulai masuk lewat gim online... #KritisTanpaMembenci;positif;positif;Hashtag kampanye bersama
+B;2026-04-01 09:47:20;Dampingi, bukan sekadar melarang. Utamakan komunikasi...;positif;positif;Gaya kampanye
